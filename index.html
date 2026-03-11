@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Instagram</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"> 
+</head>
+<body>
+
+<div class="app-container">
+
+    <header>
+        <div class="header-title">miguelrojas_p <i class="fa-solid fa-chevron-down" style="font-size: 14px;"></i></div>
+        
+        <input type="checkbox" id="menu-toggle">
+        <label for="menu-toggle" class="menu-icon"><i class="fa-solid fa-bars"></i></label>
+
+        <div class="menu-overlay">
+            <div class="menu-header">
+                <label for="menu-toggle" class="back-btn"><i class="fa-solid fa-arrow-left"></i></label>
+                <h2>Configuración y actividad</h2>
+            </div>
+            
+            <div class="menu-content">
+                <div class="search-bar">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    <input type="text" placeholder="Buscar">
+                </div>
+
+                <div class="menu-section">
+                    <div class="section-title">
+                        <span>Tu cuenta</span>
+                        <span class="meta-logo"><i class="fa-solid fa-infinity"></i> Meta</span>
+                    </div>
+                    
+                    <div class="menu-item account-center">
+                        <i class="fa-regular fa-circle-user icon-left"></i>
+                        <div class="item-text">
+                            <h3>Centro de cuentas</h3>
+                            <p>Contraseña, seguridad, datos personales, preferencias de anuncios</p>
+                        </div>
+                        <i class="fa-solid fa-chevron-right icon-right"></i>
+                    </div>
+                    
+                    <p class="account-desc">
+                        Administra tus experiencias conectadas y la configuración de las cuentas en las tecnologías de Meta. <a href="#">Más información</a>
+                    </p>
+                </div>
+
+                <hr class="divider">
+
+                <div class="menu-section">
+                    <h3 class="section-heading">Cómo usas Instagram</h3>
+                    
+                    <a href="#" class="menu-item">
+                        <i class="fa-regular fa-bookmark icon-left"></i>
+                        <span class="item-name">Guardado</span>
+                        <i class="fa-solid fa-chevron-right icon-right"></i>
+                    </a>
+                    <a href="#" class="menu-item">
+                        <i class="fa-solid fa-clock-rotate-left icon-left"></i>
+                        <span class="item-name">Archivo</span>
+                        <i class="fa-solid fa-chevron-right icon-right"></i>
+                    </a>
+                    <a href="#" class="menu-item">
+                        <i class="fa-solid fa-chart-line icon-left"></i>
+                        <span class="item-name">Tu actividad</span>
+                        <i class="fa-solid fa-chevron-right icon-right"></i>
+                    </a>
+                    <a href="#" class="menu-item">
+                        <i class="fa-regular fa-bell icon-left"></i>
+                        <span class="item-name">Notificaciones</span>
+                        <i class="fa-solid fa-chevron-right icon-right"></i>
+                    </a>
+                    <a href="#" class="menu-item">
+                        <i class="fa-solid fa-stopwatch icon-left"></i>
+                        <span class="item-name">Administración del tiempo</span>
+                        <i class="fa-solid fa-chevron-right icon-right"></i>
+                    </a>
+                </div>
+
+                <hr class="divider">
+
+                <div class="menu-section">
+                    <h3 class="section-heading">Quién puede ver tu contenido</h3>
+                    
+                    <a href="#" class="menu-item">
+                        <i class="fa-solid fa-lock icon-left"></i>
+                        <span class="item-name">Privacidad de la cuenta</span>
+                        <div class="item-status">Privada <i class="fa-solid fa-chevron-right icon-right"></i></div>
+                    </a>
+                    <a href="#" class="menu-item">
+                        <i class="fa-solid fa-star icon-left"></i>
+                        <span class="item-name">Mejores amigos</span>
+                        <div class="item-status">0 <i class="fa-solid fa-chevron-right icon-right"></i></div>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <div class="perfil">
+        <div class="perfil-foto">
+            <img src="img/familia.png" alt="foto perfil">
+        </div>
+        <div class="perfil-info">
+            <h1>miguelrojas_p ⚙️</h1>
+            <div class="stats">
+                <span><b>6</b> publicaciones</span>
+                <span><b>319</b> seguidores</span>
+                <span><b>297</b> seguidos</span>
+            </div>
+            <div class="botones">
+                <button>Editar perfil</button>
+                <button>Ver archivo</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="destacadas">
+        <div class="historia">
+            <img src="img/mazda 3.png" alt="historia">
+            <p>Carro</p>
+        </div>
+        <div class="historia">
+            <img src="img/bmw.png" alt="historia">
+            <p>BMW</p>
+        </div>
+        <div class="historia">
+            <img src="img/dt 125.png" alt="historia">
+            <p>Moto</p>
+        </div>
+    </div>
+
+    <div class="tabs">
+        <i class="fa-solid fa-table-cells active"></i>
+        <i class="fa-solid fa-film"></i>
+        <i class="fa-regular fa-bookmark"></i>
+        <i class="fa-regular fa-user"></i>
+    </div>
+
+    <div class="grid">
+        <div class="post"><img src="img/yk .png" alt=""></div>
+        <div class="post"><img src="img/bendito.png" alt=""></div>
+        <div class="post"><img src="img/la maravilla.png" alt=""></div>
+        <div class="post"><img src="img/miguel.png" alt=""></div>
+        <div class="post"><img src="img/real madrid.png" alt=""></div>
+        <div class="post"><img src="img/la kkk.png" alt=""></div>
+        <div class="post"><img src="img/donald trump.png" alt=""></div>
+        <div class="post"><img src="img/bmw.png" alt=""></div>
+        <div class="post"><img src="img/dt 125.png" alt=""></div>
+    </div>
+
+    <div class="nav">
+        <i class="fa-solid fa-house"></i>
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <i class="fa-solid fa-square-plus"></i>
+        <i class="fa-solid fa-film"></i>
+        <i class="fa-solid fa-user"></i>
+    </div>
+
+</div> </body>
+</html>
